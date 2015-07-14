@@ -10,7 +10,7 @@ where:
 
 **min.p** - minimum p-value admitted (to avoid zero p-values/adjusted p-values which give troubles with inverse cdf)
 
-**min.p** - very large **z**s corresponding to **min.p** (i.e z > 37) are not adjusted, as their bias is essentially zero) 
+**min.p** - very large **z**s corresponding to **min.p** (i.e **z** > 37) are not adjusted, as their bias is essentially zero) 
 
 
     FIQT<-function(z=z, min.p=10^-300){
